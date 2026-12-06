@@ -1,0 +1,5 @@
+{
+  "host": "root@campfire.zdstudios.network",
+  "key": "~/.ssh/claude-vps",
+  "dir": "/opt/campfire/updates"
+}

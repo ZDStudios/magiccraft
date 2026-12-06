@@ -1,0 +1,29 @@
+{
+  "title": "Campfire Servers",
+  "servers": [
+    {
+      "id": "magiccraft",
+      "name": "MagicCraft",
+      "featured": true,
+      "tagline": "Create, magic, seasons, spells & gears.",
+      "description": "Our modded survival world on **NeoForge 1.21.1**: Create, Ars Nouveau magic, seasons, spells and gears.\n\nPress **Install** once. Campfire downloads the full MagicCraft client (mods, configs and the Complementary shaders), sets up NeoForge and Java, and adds the server to your list.\n\nEvery time you join, **Magic Sync** checks your mods against the server. If anything changed it updates them, closes the game, and Campfire starts it again for you.",
+      "address": "magiccraft.zdstudios.network",
+      "minecraft": "1.21.1",
+      "loader": {
+        "type": "neoforge",
+        "version": "21.1.268"
+      },
+      "pack": {
+        "url": "http://zdstudios37.duckdns.org:8098/f/Ydor7ZUQgrYw8g96/MagicCraft-Client.zip",
+        "sha256": "74815dbc4da09f46d77f395841cd9fcbddf8b3f82a82da865774fca5872dee48"
+      },
+      "sync": "magicsync",
+      "memoryMB": 6144,
+      "icon": "https://campfire.zdstudios.network/magiccraft.png",
+      "tags": [
+        "Modded",
+        "Create"
+      ]
+    }
+  ]
+}
