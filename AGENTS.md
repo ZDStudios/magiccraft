@@ -33,7 +33,7 @@ deployment only. Never commit secrets (tokens, passwords, AutoModpack `.private`
   in `site/servers.json`. It's a plain zip of the client folder (mods, config, shaderpacks, options.txt).
 - Mod sync on join: **Magic Sync** (`magicsync-1.0.0.jar`, Zayn's own mod, in the pack and on the server).
   It sends the server's mod manifest while connecting, updates/removes mods, rewrites `config/magicsync-state.json`
-  and closes the game. Campfire restarts it automatically. The feed entry says `"sync": "magicsync"`.
+  and closes the game. Campfire restarts it automatically. The feed entry declares it as `"sync": { "name": "Magic Sync", "stateFile": "config/magicsync-state.json" }`.
   **AutoModpack is no longer used.** No fingerprint step.
 - Don't distribute `My Drive/Magic Craft/MagicCraft 2.0.0.mrpack`: it contains AutoModpack client secrets.
 

@@ -17,7 +17,10 @@
         "url": "http://zdstudios37.duckdns.org:8098/f/Ydor7ZUQgrYw8g96/MagicCraft-Client.zip",
         "sha256": "74815dbc4da09f46d77f395841cd9fcbddf8b3f82a82da865774fca5872dee48"
       },
-      "sync": "magicsync",
+      "sync": {
+        "name": "Magic Sync",
+        "stateFile": "config/magicsync-state.json"
+      },
       "memoryMB": 6144,
       "icon": "https://campfire.zdstudios.network/magiccraft.png",
       "tags": [
