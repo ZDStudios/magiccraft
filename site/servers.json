@@ -6,7 +6,7 @@
       "name": "MagicCraft",
       "featured": true,
       "tagline": "Create, magic, seasons, spells & gears.",
-      "description": "Our modded survival world on **NeoForge 1.21.1**: Create, Ars Nouveau magic, seasons, spells and gears.\n\nPress **Install** once. Campfire downloads the full MagicCraft client (mods, configs and the Complementary shaders), sets up NeoForge and Java, and adds the server to your list.\n\nEvery time you join, **Magic Sync** checks your mods against the server. If anything changed it updates them, closes the game, and Campfire starts it again for you.",
+      "description": "Our modded survival world on **NeoForge 1.21.1**: Create, Ars Nouveau magic, seasons, spells and gears.\n\nPress **Install** once. Campfire downloads the full MagicCraft client (mods, configs, shaders and resource packs), sets up NeoForge and Java, and adds the server to your list.\n\nEvery time you join, **Magic Sync** checks your mods against the server. If anything changed it updates them, closes the game, and Campfire starts it again for you.",
       "address": "magiccraft.zdstudios.network",
       "minecraft": "1.21.1",
       "loader": {
