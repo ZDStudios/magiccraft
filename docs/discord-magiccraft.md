@@ -11,7 +11,9 @@ Windows: run `Campfire-Setup.exe` (if Windows warns you, click **More info → R
 
 **4. Press Play.** It joins `magiccraft.zdstudios.network` automatically.
 
-🔄 **Updates are automatic.** When the server changes its mods, Magic Sync updates yours when you join and Campfire restarts the game for you. Campfire updates itself too.
+🔄 **Updates are automatic.** Every time you press Play, Campfire checks the server's mod list and updates your mods before the game starts, so you always join with the right mods. Campfire updates itself too.
+
+⚠️ **Getting "channel … missing on the client side" errors?** Your mods are out of date. Install Campfire (above) and press Play. If you're already on Campfire, it updates itself to 1.2.2 and fixes this. Still on Prism? Re-download the pack from the same link: http://zdstudios37.duckdns.org:8098/s/magiccraft-prism (it always has the current mods).
 
 📺 **Setup video (2 min):** https://campfire.zdstudios.network/campfire-setup.mp4
 

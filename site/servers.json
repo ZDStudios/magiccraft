@@ -6,7 +6,7 @@
       "name": "MagicCraft",
       "featured": true,
       "tagline": "Create, magic, seasons, spells & gears.",
-      "description": "Our modded survival world on **NeoForge 1.21.1**: Create, Ars Nouveau magic, seasons, spells and gears.\n\nPress **Install** once. Campfire downloads the full MagicCraft client (mods, configs, shaders and resource packs), sets up NeoForge and Java, and adds the server to your list.\n\nEvery time you join, **Magic Sync** checks your mods against the server. If anything changed it updates them, closes the game, and Campfire starts it again for you.",
+      "description": "Our modded survival world on **NeoForge 1.21.1**: Create, Ars Nouveau magic, seasons, spells and gears.\n\nPress **Install** once. Campfire downloads every mod the server runs (plus Sodium, Iris and the Complementary shaders), sets up NeoForge and Java, and adds the server to your list.\n\nEvery time you press **Play**, Campfire checks the server's mod list first and updates you before the game starts, so you always join with exactly the right mods.",
       "address": "magiccraft.zdstudios.network",
       "minecraft": "1.21.1",
       "loader": {
@@ -14,8 +14,7 @@
         "version": "21.1.268"
       },
       "pack": {
-        "url": "http://zdstudios37.duckdns.org:8098/f/JhxoWDMI3Jx9waTO/MagicCraft-Prism.zip",
-        "sha256": "886789fb1a5965eebc79220226d33e886fc1140c6221f2076e0059ab07658f8d"
+        "url": "http://zdstudios37.duckdns.org:8098/f/magiccraft-pack/MagicCraft.mrpack"
       },
       "sync": {
         "name": "Magic Sync",
