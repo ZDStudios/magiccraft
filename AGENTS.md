@@ -28,6 +28,9 @@ deployment only. Never commit secrets (tokens, passwords, AutoModpack `.private`
 
 ## MagicCraft itself
 
+**Changing mods or the modpack? Read `docs/MODPACK.md` first.**
+
+
 - Address `magiccraft.zdstudios.network:25565` (port-forwarded to Zayn's home server). NeoForge 21.1.268 on Minecraft 1.21.1.
 - Client pack: **generated automatically from the server's own mods folder** by `~/magiccraft-pack` on the home
   server (`server@100.72.212.4` over Tailscale). A systemd user timer (`magiccraft-pack.timer`) runs `update.sh` every
