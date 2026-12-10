@@ -22,6 +22,9 @@
       },
       "memoryMB": 6144,
       "icon": "https://campfire.zdstudios.network/magiccraft.png",
+      "faces": {
+        "Nabu": "https://campfire.zdstudios.network/nabu-face.png"
+      },
       "tags": [
         "Modded",
         "Create"
